@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shai's Catering — Heerlijk Surinaams · Authentieke catering vanaf 20 gasten</title>
+  <meta name="description" content="Shai's Catering — heerlijke Surinaamse catering met authentieke kruiden en specerijen. Nasi, bami, saoto, roti en meer. Voor 20 tot 1.000+ gasten, in heel Nederland." />
+
+  <link rel="icon" href="images/logokleur.png" />
+  <link rel="apple-touch-icon" href="images/logokleur.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-wrap">
+
+      <a href="#top" class="logo" aria-label="Shai's Catering — home">
+        <img src="images/logokleur.png" alt="" class="logo-img" />
+        <span class="logo-text">
+          <span class="logo-name">Shai&rsquo;s Catering</span>
+          <span class="logo-sub">Heerlijk Surinaams</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Hoofdnavigatie">
+        <a href="#verhaal">Verhaal</a>
+        <a href="#keuken">Keuken</a>
+        <a href="#menus">Menu&rsquo;s</a>
+        <a href="#galerij">Galerij</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Offerte</a>
+      </nav>
+
+      <a href="https://wa.me/31683831717?text=Hoi%20Shai%2C%20ik%20wil%20graag%20een%20offerte%20aanvragen." target="_blank" rel="noopener" class="btn-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-nav-icon">
+          <path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.3 0-.5 0-.1-.6-1.5-.9-2.1-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.4 0 1.4 1.1 2.7 1.2 2.9.1.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4 0-.1-.3-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menu openen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-image" role="img" aria-label="Surinaams buffet"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-grid">
+
+      <div class="hero-content">
+        <p class="hero-eyebrow"><span></span>Surinaamse catering &middot; Heel Nederland<span></span></p>
+
+        <h1 class="hero-title">
+          <span class="hero-line">Heerlijk</span>
+          <span class="hero-line hero-line--accent"><em>Surinaams</em></span>
+          <span class="hero-line hero-line--small">op uw tafel.</span>
+        </h1>
+
+        <p class="hero-tagline">
+          Authentieke Surinaamse gerechten, bereid met de beste kruiden en specerijen.
+          Van knapperige bara tot geurige saoto &mdash; voor 20 tot 1.000+ gasten.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#menus" class="btn btn-primary">Bekijk de menu&rsquo;s</a>
+          <a href="#contact" class="btn btn-ghost">Vraag offerte aan</a>
+        </div>
+
+        <ul class="hero-meta" aria-label="Kerncijfers">
+          <li><span class="meta-num">20+</span><span class="meta-label">jaar smaakkennis</span></li>
+          <li><span class="meta-num">20&ndash;1000</span><span class="meta-label">gasten per event</span></li>
+          <li><span class="meta-num">100%</span><span class="meta-label">authentiek bereid</span></li>
+        </ul>
+      </div>
+
+      <aside class="hero-card" aria-hidden="true">
+        <div class="hero-card-img">
+          <img src="images/photo-output1.jpeg" alt="" loading="eager" />
+        </div>
+        <div class="hero-card-tag">
+          <span class="hero-card-tag-num">06</span>
+          <span class="hero-card-tag-text">vaste menu&rsquo;s<br/>+ maatwerk</span>
+        </div>
+      </aside>
+
+    </div>
+
+    <a href="#verhaal" class="hero-scroll" aria-label="Scroll naar beneden">
+      <span></span><em>Ontdek</em>
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE / SMAAK-STRIP ============ -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Nasi</span><span>&middot;</span>
+      <span>Bami</span><span>&middot;</span>
+      <span>Saoto Soep</span><span>&middot;</span>
+      <span>Tjauwmin</span><span>&middot;</span>
+      <span>Gele Nasi</span><span>&middot;</span>
+      <span>Ketjap Kip</span><span>&middot;</span>
+      <span>Sate</span><span>&middot;</span>
+      <span>Bakbanaan</span><span>&middot;</span>
+      <span>Roti</span><span>&middot;</span>
+      <span>Bara</span><span>&middot;</span>
+      <span>Dhal</span><span>&middot;</span>
+      <span>Chutney</span><span>&middot;</span>
+      <!-- duplicate for seamless loop -->
+      <span>Nasi</span><span>&middot;</span>
+      <span>Bami</span><span>&middot;</span>
+      <span>Saoto Soep</span><span>&middot;</span>
+      <span>Tjauwmin</span><span>&middot;</span>
+      <span>Gele Nasi</span><span>&middot;</span>
+      <span>Ketjap Kip</span><span>&middot;</span>
+      <span>Sate</span><span>&middot;</span>
+      <span>Bakbanaan</span><span>&middot;</span>
+      <span>Roti</span><span>&middot;</span>
+      <span>Bara</span><span>&middot;</span>
+      <span>Dhal</span><span>&middot;</span>
+      <span>Chutney</span><span>&middot;</span>
+    </div>
+  </section>
+
+  <!-- ============ VERHAAL / OVER ============ -->
+  <section class="section about" id="verhaal">
+    <div class="container about-wrap">
+
+      <div class="about-images">
+        <div class="about-img about-img--main">
+          <img src="images/29b31c4a-65e1-41f2-9f44-ba271bfbc556.jpg" alt="Shai's Surinaams buffet" loading="lazy" />
+        </div>
+        <div class="about-img about-img--mini">
+          <img src="images/photo-output2.jpeg" alt="Shai's gerechten van dichtbij" loading="lazy" />
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-line">Vers</span>
+          <span class="about-badge-line about-badge-line--big">elke</span>
+          <span class="about-badge-line">dag</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <p class="eyebrow">Ons verhaal</p>
+        <h2 class="section-title">
+          De smaak van<br/>
+          <em>thuis</em>, voor<br/>
+          uw gasten.
+        </h2>
+
+        <p class="lead">
+          Bij Shai&rsquo;s Catering geloven we dat goed eten verbindt. Daarom bereiden
+          we elk gerecht zoals het hoort: met geduld, met liefde, en met de
+          authentieke kruiden &amp; specerijen die de Surinaamse keuken zo
+          onmiskenbaar maken.
+        </p>
+
+        <p>
+          Of u nu een intieme verjaardag van twintig gasten plant of een groot
+          familie-event van duizend &mdash; bij ons krijgt u dezelfde aandacht,
+          dezelfde rijke smaken en dezelfde toewijding. We koken vers, we koken
+          eerlijk, en we koken met trots.
+        </p>
+
+        <blockquote class="about-quote">
+          <span class="about-quote-mark" aria-hidden="true">&ldquo;</span>
+          <p>Verwen uw gasten met ons Surinaamse buffet &mdash; van kleine kring tot grote zaal.</p>
+        </blockquote>
+
+        <a href="#contact" class="link-arrow">
+          <span>Plan uw event</span>
+          <svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6 h22 M16 0 l6 6 -6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ KEUKEN / WAT WE DOEN ============ -->
+  <section class="section cuisine" id="keuken">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="eyebrow">Onze keuken</p>
+        <h2 class="section-title">
+          Vier manieren waarop wij<br/><em>uw event laten smaken.</em>
+        </h2>
+        <p class="section-sub">
+          Van klassiek buffet tot puur vegetarisch, van familiefeest tot
+          bedrijfsevent &mdash; we passen ons aan u aan, niet andersom.
+        </p>
+      </div>
+
+      <div class="cuisine-grid">
+
+        <article class="cuisine-card">
+          <div class="cuisine-card-img">
+            <img src="images/photo-output.jpeg" alt="Surinaams buffet" loading="lazy" />
+          </div>
+          <div class="cuisine-card-body">
+            <span class="cuisine-card-num">01</span>
+            <h3>Klassiek Surinaams</h3>
+            <p>Nasi, bami, tjauwmin, ketjap kip, sambal, zuurgoed en bakbanaan &mdash; de gerechten waar iedereen voor terugkomt, in het juiste evenwicht.</p>
+            <ul class="cuisine-card-tags">
+              <li>Nasi &amp; bami</li>
+              <li>Saoto soep</li>
+              <li>Sate</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="cuisine-card">
+          <div class="cuisine-card-img">
+            <img src="images/IMG_6525.jpeg" alt="Vegetarische Surinaamse gerechten" loading="lazy" />
+          </div>
+          <div class="cuisine-card-body">
+            <span class="cuisine-card-num">02</span>
+            <h3>Volledig vegetarisch</h3>
+            <p>Een complete, smaakvolle Surinaamse maaltijd zonder vlees. Van bruine nasi en gele nasi tot dhal, kharie en chutney &mdash; voor wie liever plantaardig eet.</p>
+            <ul class="cuisine-card-tags">
+              <li>Dev Bhojan</li>
+              <li>Dhal &amp; roti</li>
+              <li>Vega sambal</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="cuisine-card">
+          <div class="cuisine-card-img">
+            <img src="images/photo-output3.jpeg" alt="Catering voor familie events" loading="lazy" />
+          </div>
+          <div class="cuisine-card-body">
+            <span class="cuisine-card-num">03</span>
+            <h3>Familie &amp; bruiloft</h3>
+            <p>Het belangrijkste moment verdient het beste eten. Wij verzorgen uw bruiloft, jubileum of familiefeest met een buffet dat de aandacht trekt &eacute;n vasthoudt.</p>
+            <ul class="cuisine-card-tags">
+              <li>Bruiloften</li>
+              <li>Verjaardagen</li>
+              <li>Religieuze events</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="cuisine-card">
+          <div class="cuisine-card-img">
+            <img src="images/IMG_3010.jpg" alt="Bedrijfscatering" loading="lazy" />
+          </div>
+          <div class="cuisine-card-body">
+            <span class="cuisine-card-num">04</span>
+            <h3>Bedrijf &amp; groot event</h3>
+            <p>Tot 1.000 gasten, op locatie, met of zonder bediening. Of het nu om een teamlunch, een opening of een groot personeelsfeest gaat &mdash; we leveren strak en op tijd.</p>
+            <ul class="cuisine-card-tags">
+              <li>Op locatie</li>
+              <li>Met personeel</li>
+              <li>Chafing dishes</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU'S ============ -->
+  <section class="section menus" id="menus">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="eyebrow">Onze menu&rsquo;s</p>
+        <h2 class="section-title">
+          Zes vaste arrangementen.<br/>
+          <em>E&eacute;n perfecte avond.</em>
+        </h2>
+        <p class="section-sub">
+          Kies een menu dat past bij uw aantal gasten en gelegenheid. Alle prijzen
+          zijn afhaalprijzen per persoon &mdash; bezorging en personeel in overleg.
+        </p>
+      </div>
+
+      <div class="menus-grid">
+
+        <article class="menu-card">
+          <header class="menu-card-head">
+            <span class="menu-card-roman">I</span>
+            <h3>Menu 01</h3>
+            <p class="menu-card-tagline">Voor 20 t/m 50 gasten</p>
+          </header>
+          <div class="menu-card-price"><span class="menu-card-price-num">&euro;8,50</span><span class="menu-card-price-pp">p.p.</span></div>
+          <ul class="menu-features">
+            <li><strong>Basis (max 2):</strong> Nasi, Hong Kong nasi met garnalen, gele nasi (massoesa), bami, tjauwmin</li>
+            <li>Geroosterde &amp; ketjap kip</li>
+            <li>Sambal, zuurgoed, peper-uien op azijn, peper sambal</li>
+            <li>Vers bereid op de dag zelf</li>
+          </ul>
+          <details class="menu-extras">
+            <summary>Aanvullingen</summary>
+            <ul>
+              <li>Groente mix / Soja &mdash; &euro;2,&ndash; p.p.</li>
+              <li>Tahoe of tempeh sambal &mdash; &euro;2,&ndash; p.p.</li>
+              <li>Sate &mdash; &euro;2,&ndash; p.s.</li>
+              <li>Saoto soep &mdash; &euro;3,&ndash; p.p.</li>
+              <li>Bakbanaan &mdash; &euro;0,40 p.s.</li>
+              <li>Chafing dish te huur &mdash; &euro;12,&ndash; (incl. brandgel)</li>
+            </ul>
+          </details>
+          <a href="#contact" class="btn btn-outline">Vraag dit menu aan</a>
+        </article>
+
+        <article class="menu-card menu-card--featured">
+          <span class="menu-card-badge">Meest gekozen</span>
+          <header class="menu-card-head">
+            <span class="menu-card-roman">II</span>
+            <h3>Menu 02</h3>
+            <p class="menu-card-tagline">Voor 50 t/m 100 gasten</p>
+          </header>
+          <div class="menu-card-price"><span class="menu-card-price-num">&euro;8,&ndash;</span><span class="menu-card-price-pp">p.p.</span></div>
+          <ul class="menu-features">
+            <li><strong>Basis (max 4):</strong> Nasi, Hong Kong nasi met garnalen, gele nasi, bami, tjauwmin</li>
+            <li>Geroosterde &amp; ketjap kip</li>
+            <li>Sambal, zuurgoed, peper-uien, peper sambal</li>
+            <li>Met personeel in overleg</li>
+          </ul>
+          <details class="menu-extras">
+            <summary>Aanvullingen</summary>
+            <ul>
+              <li>Groente mix / Soja &mdash; &euro;1,75 p.p.</li>
+              <li>Tahoe of tempeh sambal &mdash; &euro;1,75 p.p.</li>
+              <li>Sate &mdash; &euro;2,&ndash; p.s.</li>
+              <li>Saoto soep &mdash; &euro;2,50 p.p.</li>
+              <li>Bakbanaan &mdash; &euro;0,35 p.s.</li>
+              <li>Chafing dish te huur &mdash; &euro;12,&ndash; (incl. brandgel)</li>
+            </ul>
+          </details>
+          <a href="#contact" class="btn btn-primary">Vraag dit menu aan</a>
+        </article>
+
+        <article class="menu-card">
+          <header class="menu-card-head">
+            <span class="menu-card-roman">III</span>
+            <h3>Menu 03</h3>
+            <p class="menu-card-tagline">Voor 100 t/m 1.000 gasten</p>
+          </header>
+          <div class="menu-card-price"><span class="menu-card-price-num">Op aanvraag</span></div>
+          <ul class="menu-features">
+            <li><strong>Basis (max 5):</strong> Nasi, Hong Kong nasi met garnalen, gele nasi, bami, tjauwmin</li>
+            <li>Saoto soep &amp; 2 soorten kip</li>
+            <li>Sambal, vega sambal, soja, zuurgoed, salade, peper-uien, peper sambal</li>
+            <li>Volledige offerte na overleg</li>
+          </ul>
+          <details class="menu-extras">
+            <summary>Aanvullingen</summary>
+            <ul>
+              <li>Sate &mdash; &euro;2,&ndash; p.s.</li>
+              <li>Groente mix &mdash; &euro;1,75 p.p.</li>
+              <li>Tempeh / tahoe &mdash; &euro;1,75 p.p.</li>
+              <li>Bakbanaan &mdash; &euro;0,30 p.s.</li>
+            </ul>
+          </details>
+          <a href="tel:+31683831717" class="btn btn-outline">Bel direct: 06 8383 1717</a>
+        </article>
+
+        <article class="menu-card menu-card--veg">
+          <span class="menu-card-badge menu-card-badge--veg">100% vega</span>
+          <header class="menu-card-head">
+            <span class="menu-card-roman">IV</span>
+            <h3>Menu 04</h3>
+            <p class="menu-card-tagline">Vegetarisch &middot; 25 t/m 1.000 gasten</p>
+          </header>
+          <div class="menu-card-price">
+            <span class="menu-card-price-num">&euro;8,50</span><span class="menu-card-price-pp">p.p. v.a. 25</span>
+            <span class="menu-card-price-alt">&euro;8,&ndash; v.a. 50 gasten</span>
+          </div>
+          <ul class="menu-features">
+            <li>Bruine nasi, bami, tjauwmin, gele nasi</li>
+            <li>Vega sambal, soja, zuurgoed, peper</li>
+            <li>Bakbanaan</li>
+            <li>Volledig plantaardig &middot; geen vlees, geen vis</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Vraag dit menu aan</a>
+        </article>
+
+        <article class="menu-card menu-card--veg">
+          <span class="menu-card-badge menu-card-badge--veg">Dev Bhojan</span>
+          <header class="menu-card-head">
+            <span class="menu-card-roman">V</span>
+            <h3>Menu 05</h3>
+            <p class="menu-card-tagline">Vegetarisch Hindoestaans &middot; 25 t/m 1.000 gasten</p>
+          </header>
+          <div class="menu-card-price">
+            <span class="menu-card-price-num">&euro;9,&ndash;</span><span class="menu-card-price-pp">p.p. v.a. 25</span>
+            <span class="menu-card-price-alt">&euro;8,50 v.a. 50 gasten</span>
+          </div>
+          <ul class="menu-features">
+            <li>Roti &mdash; dagvers gemaakt</li>
+            <li>Basmati rijst</li>
+            <li>Kharie, khora, aardappel-kousenband, dhal</li>
+            <li>Chutney</li>
+            <li>Met personeel in overleg</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Vraag dit menu aan</a>
+        </article>
+
+        <article class="menu-card">
+          <header class="menu-card-head">
+            <span class="menu-card-roman">VI</span>
+            <h3>Menu 06</h3>
+            <p class="menu-card-tagline">Roti- &amp; rijstmenu &middot; 25 t/m 1.000+ gasten</p>
+          </header>
+          <div class="menu-card-price">
+            <span class="menu-card-price-num">v.a. &euro;7,50</span><span class="menu-card-price-pp">p.p.</span>
+          </div>
+          <ul class="menu-features">
+            <li><strong>Doks, aardappel &amp; groente</strong> &mdash; &euro;9,&ndash; (v.a. 25) &middot; &euro;8,50 (v.a. 100)</li>
+            <li><strong>Kip, aardappel &amp; groente</strong> &mdash; &euro;8,50 (v.a. 25) &middot; &euro;7,50 (v.a. 150)</li>
+            <li>Keuze uit rijst of dagvers gebakken roti</li>
+            <li>Inclusief sambal, chutney en zuurgoed</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Vraag dit menu aan</a>
+        </article>
+
+      </div>
+
+      <!-- Maatwerk band -->
+      <div class="menu-custom">
+        <div class="menu-custom-content">
+          <p class="eyebrow eyebrow--light">Iets unieks?</p>
+          <h3 class="menu-custom-title">Liever volledig op maat.</h3>
+          <p class="menu-custom-text">
+            Bruiloft, religieuze ceremonie, themabuffet of een hele specifieke
+            wens? Bel of whatsapp ons direct &mdash; we denken graag mee en stellen
+            samen met u het juiste menu samen.
+          </p>
+        </div>
+        <div class="menu-custom-actions">
+          <a href="tel:+31683831717" class="btn btn-primary">Bel 06 8383 1717</a>
+          <a href="https://wa.me/31683831717?text=Hoi%20Shai%2C%20ik%20wil%20een%20menu%20op%20maat." target="_blank" rel="noopener" class="btn btn-ghost-light">Stuur WhatsApp</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ GALERIJ ============ -->
+  <section class="section gallery" id="galerij">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="eyebrow">Een blik op ons werk</p>
+        <h2 class="section-title">Smaak in <em>beeld.</em></h2>
+        <p class="section-sub">
+          Een selectie uit onze events &mdash; gerechten, buffetten en sfeermomenten.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <a href="images/photo-output1.jpeg" class="gallery-item gallery-item--tall" aria-label="Foto vergroten">
+          <img src="images/photo-output1.jpeg" alt="" loading="lazy" />
+        </a>
+        <a href="images/photo-output.jpeg" class="gallery-item" aria-label="Foto vergroten">
+          <img src="images/photo-output.jpeg" alt="" loading="lazy" />
+        </a>
+        <a href="images/photo-output2.jpeg" class="gallery-item" aria-label="Foto vergroten">
+          <img src="images/photo-output2.jpeg" alt="" loading="lazy" />
+        </a>
+        <a href="images/photo-output3.jpeg" class="gallery-item gallery-item--wide" aria-label="Foto vergroten">
+          <img src="images/photo-output3.jpeg" alt="" loading="lazy" />
+        </a>
+        <a href="images/29b31c4a-65e1-41f2-9f44-ba271bfbc556.jpg" class="gallery-item" aria-label="Foto vergroten">
+          <img src="images/29b31c4a-65e1-41f2-9f44-ba271bfbc556.jpg" alt="" loading="lazy" />
+        </a>
+        <a href="images/EA542850-18E4-4C34-A70C-2855C055ABDA_1_105_c.jpeg" class="gallery-item" aria-label="Foto vergroten">
+          <img src="images/EA542850-18E4-4C34-A70C-2855C055ABDA_1_105_c.jpeg" alt="" loading="lazy" />
+        </a>
+        <a href="images/01da39e9-3106-4269-b580-cbea4d8ede96.jpeg" class="gallery-item" aria-label="Foto vergroten">
+          <img src="images/01da39e9-3106-4269-b580-cbea4d8ede96.jpeg" alt="" loading="lazy" />
+        </a>
+        <a href="images/2a81719d-309c-4440-9993-acd0f118e65e.JPG" class="gallery-item gallery-item--tall" aria-label="Foto vergroten">
+          <img src="images/2a81719d-309c-4440-9993-acd0f118e65e.JPG" alt="" loading="lazy" />
+        </a>
+        <a href="images/ea908ef3-34b0-4c39-8fd0-2b8951dae559.jpeg" class="gallery-item" aria-label="Foto vergroten">
+          <img src="images/ea908ef3-34b0-4c39-8fd0-2b8951dae559.jpeg" alt="" loading="lazy" />
+        </a>
+        <a href="images/IMG_3010.jpg" class="gallery-item" aria-label="Foto vergroten">
+          <img src="images/IMG_3010.jpg" alt="" loading="lazy" />
+        </a>
+        <a href="images/IMG_6525.jpeg" class="gallery-item gallery-item--wide" aria-label="Foto vergroten">
+          <img src="images/IMG_6525.jpeg" alt="" loading="lazy" />
+        </a>
+        <a href="images/IMG_1510.JPG" class="gallery-item" aria-label="Foto vergroten">
+          <img src="images/IMG_1510.JPG" alt="" loading="lazy" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOE HET WERKT ============ -->
+  <section class="section process">
+    <div class="container">
+
+      <div class="section-header section-header--light">
+        <p class="eyebrow eyebrow--light">Hoe het werkt</p>
+        <h2 class="section-title section-title--light">
+          Van eerste contact tot<br/><em>laatste hap.</em>
+        </h2>
+      </div>
+
+      <ol class="process-steps">
+        <li class="process-step">
+          <span class="process-step-num">01</span>
+          <h3>U neemt contact op</h3>
+          <p>Bel, mail of whatsapp ons. Vertel ons over uw event: hoeveel gasten, wat voor gelegenheid, op welke datum.</p>
+        </li>
+        <li class="process-step">
+          <span class="process-step-num">02</span>
+          <h3>Wij maken een offerte</h3>
+          <p>Binnen 24 uur ontvangt u een passende, transparante offerte &mdash; afgestemd op uw aantal en wensen.</p>
+        </li>
+        <li class="process-step">
+          <span class="process-step-num">03</span>
+          <h3>Wij bereiden alles vers</h3>
+          <p>Op de dag zelf bereiden we elk gerecht vers, met dezelfde zorg of het er nu twintig of duizend zijn.</p>
+        </li>
+        <li class="process-step">
+          <span class="process-step-num">04</span>
+          <h3>U geniet, wij regelen</h3>
+          <p>U bezorgen we &mdash; of we komen op locatie, met chafing dishes en bediening waar gewenst. Eet smakelijk.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS / REVIEWS ============ -->
+  <section class="section testimonials" id="reviews">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="eyebrow">Wat gasten zeggen</p>
+        <h2 class="section-title">Smaak die je <em>onthoudt.</em></h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <figure class="testimonial">
+          <div class="testimonial-stars" aria-label="5 sterren">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <blockquote>
+            Voor onze bruiloft kozen we Shai&rsquo;s en het was een schot in de roos.
+            120 gasten, alles op tijd, en de saoto-soep wordt nog wekenlang
+            besproken in de familie.
+          </blockquote>
+          <figcaption>
+            <strong>Anil &amp; Priya</strong>
+            <span>Bruiloft &middot; 2024</span>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial testimonial--accent">
+          <div class="testimonial-stars" aria-label="5 sterren">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <blockquote>
+            We organiseren elk kwartaal een teamlunch en Shai&rsquo;s is onze vaste
+            keuze. Constante kwaliteit, vriendelijke communicatie en altijd
+            stipt op tijd. Geen verrassingen.
+          </blockquote>
+          <figcaption>
+            <strong>Office manager</strong>
+            <span>Bedrijf, Rotterdam</span>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <div class="testimonial-stars" aria-label="5 sterren">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <blockquote>
+            De ketjap kip smaakt precies zoals mijn moeder hem vroeger maakte.
+            Drie events achter elkaar geboekt, drie keer raak.
+          </blockquote>
+          <figcaption>
+            <strong>Mevr. Jhingoer</strong>
+            <span>Familiejubileum</span>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <div class="testimonial-stars" aria-label="5 sterren">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <blockquote>
+            We hadden 30 gasten en waren bang dat het te klein zou zijn voor een
+            cateraar. Niets bleek minder waar &mdash; zelfde aandacht en kwaliteit
+            als bij grote events.
+          </blockquote>
+          <figcaption>
+            <strong>Familie de Vries</strong>
+            <span>60ste verjaardag</span>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial testimonial--accent">
+          <div class="testimonial-stars" aria-label="5 sterren">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <blockquote>
+            Het Dev Bhojan menu was werkelijk fantastisch. Vers gemaakte roti,
+            de dhal, de kharie &mdash; alles op smaak en met respect bereid voor
+            onze ceremonie.
+          </blockquote>
+          <figcaption>
+            <strong>Familie Soebdhan</strong>
+            <span>Religieuze ceremonie</span>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <div class="testimonial-stars" aria-label="5 sterren">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <blockquote>
+            De bami. Echt. De bami.
+          </blockquote>
+          <figcaption>
+            <strong>Manodj J.</strong>
+            <span>Op de eerste hap</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section faq">
+    <div class="container faq-wrap">
+
+      <div class="faq-intro">
+        <p class="eyebrow">Veelgestelde vragen</p>
+        <h2 class="section-title">Goed om <em>te weten.</em></h2>
+        <p class="section-sub">
+          Iets niet beantwoord? Stuur een berichtje &mdash; we reageren snel.
+        </p>
+      </div>
+
+      <ul class="faq-list">
+        <li class="faq-item">
+          <details>
+            <summary>
+              <span>Vanaf hoeveel gasten kan ik bestellen?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>We cateren vanaf 20 gasten en groeien moeiteloos mee tot 1.000+ gasten. Voor zeer kleine events kunt u altijd vrijblijvend overleggen wat er mogelijk is.</p>
+            </div>
+          </details>
+        </li>
+        <li class="faq-item">
+          <details>
+            <summary>
+              <span>Bezorgen jullie of moet ik afhalen?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Beide kan. De vermelde menuprijzen zijn afhaalprijzen. Bezorging in heel Nederland is mogelijk; we maken een passende prijs op basis van locatie en tijdstip.</p>
+            </div>
+          </details>
+        </li>
+        <li class="faq-item">
+          <details>
+            <summary>
+              <span>Komen jullie ook met personeel op locatie?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Ja. Vanaf menu 02 is bediening op locatie mogelijk in overleg, inclusief chafing dishes (te huur voor &euro;12,&ndash; per stuk, brandgel inbegrepen).</p>
+            </div>
+          </details>
+        </li>
+        <li class="faq-item">
+          <details>
+            <summary>
+              <span>Is alles vers gemaakt?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Ja. We bereiden alles op de dag zelf, met authentieke kruiden en specerijen. De roti voor menu 05 wordt zelfs dagvers gebakken.</p>
+            </div>
+          </details>
+        </li>
+        <li class="faq-item">
+          <details>
+            <summary>
+              <span>Hebben jullie vegetarische opties?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Zeker. Menu 04 en 05 zijn volledig vegetarisch. Menu 05 (Dev Bhojan) is bovendien geschikt voor religieuze gelegenheden. Bij andere menu&rsquo;s zijn vegetarische bijgerechten als tahoe sambal of vega sambal als optie verkrijgbaar.</p>
+            </div>
+          </details>
+        </li>
+        <li class="faq-item">
+          <details>
+            <summary>
+              <span>Hoe snel hoor ik iets terug op een aanvraag?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Binnen 24 uur. Liever direct contact? Bel of stuur een WhatsApp naar 06 8383 1717 &mdash; dan regelen we het meteen.</p>
+            </div>
+          </details>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="container contact-wrap">
+
+      <div class="contact-form-wrap">
+        <p class="eyebrow">Offerte aanvragen</p>
+        <h2 class="section-title">Plan uw <em>event.</em></h2>
+        <p class="section-sub">
+          Vul het formulier in en u hoort binnen 24 uur. Liever direct overleggen?
+          Bel of stuur een WhatsApp.
+        </p>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="naam">Naam <span aria-hidden="true">*</span></label>
+              <input id="naam" name="naam" type="text" required autocomplete="name" />
+            </div>
+            <div class="form-field">
+              <label for="email">E-mail <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="telefoon">Telefoon</label>
+              <input id="telefoon" name="telefoon" type="tel" autocomplete="tel" />
+            </div>
+            <div class="form-field">
+              <label for="datum">Datum event</label>
+              <input id="datum" name="datum" type="date" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="gasten">Aantal gasten</label>
+              <input id="gasten" name="gasten" type="number" min="20" placeholder="bijv. 80" />
+            </div>
+            <div class="form-field">
+              <label for="menu">Menu interesse</label>
+              <select id="menu" name="menu">
+                <option value="">Kies&hellip;</option>
+                <option>Menu 01 &mdash; 20 t/m 50 gasten</option>
+                <option>Menu 02 &mdash; 50 t/m 100 gasten</option>
+                <option>Menu 03 &mdash; 100 t/m 1.000 gasten</option>
+                <option>Menu 04 &mdash; Vegetarisch</option>
+                <option>Menu 05 &mdash; Vegetarisch Dev Bhojan</option>
+                <option>Menu 06 &mdash; Roti / Rijst</option>
+                <option>Volledig op maat</option>
+                <option>Weet ik nog niet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="locatie">Locatie / plaats</label>
+            <input id="locatie" name="locatie" type="text" placeholder="bijv. Den Haag" />
+          </div>
+
+          <div class="form-field">
+            <label for="bericht">Uw bericht</label>
+            <textarea id="bericht" name="bericht" rows="4" placeholder="Vertel ons over uw event&hellip;"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Aanvraag versturen</button>
+            <a href="https://wa.me/31683831717?text=Hoi%20Shai%2C%20ik%20heb%20een%20vraag." target="_blank" rel="noopener" class="form-link">
+              of stuur direct via WhatsApp &rarr;
+            </a>
+          </div>
+        </form>
+      </div>
+
+      <aside class="contact-info">
+        <div class="contact-info-card">
+          <h3>Direct contact</h3>
+          <ul class="contact-details">
+            <li>
+              <span class="contact-label">Telefoon</span>
+              <a href="tel:+31683831717">06 8383 1717</a>
+              <small>Bellen mag, WhatsApp mag ook</small>
+            </li>
+            <li>
+              <span class="contact-label">Werkgebied</span>
+              <span>Heel Nederland</span>
+              <small>Op locatie of afhaal</small>
+            </li>
+            <li>
+              <span class="contact-label">Reactietijd</span>
+              <span>Binnen 24 uur</span>
+              <small>Meestal sneller</small>
+            </li>
+          </ul>
+
+          <a href="https://wa.me/31683831717?text=Hoi%20Shai%2C%20ik%20wil%20graag%20een%20offerte." target="_blank" rel="noopener" class="btn-whatsapp">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.3 0-.5 0-.1-.6-1.5-.9-2.1-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.4 0 1.4 1.1 2.7 1.2 2.9.1.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4 0-.1-.3-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.8-3.1-.2-.3c-.8-1.4-1.3-2.9-1.3-4.5C3.5 7.3 7.3 3.5 12 3.5s8.5 3.8 8.5 8.5-3.8 8.2-8.5 8.2z"/>
+            </svg>
+            <span>Direct via WhatsApp</span>
+          </a>
+        </div>
+
+        <div class="contact-meta">
+          <p><span>Catering</span> Heerlijk Surinaams</p>
+          <p><span>Werkgebied</span> Nederland</p>
+          <p><span>Sinds</span> al ruim 20 jaar</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-wrap">
+
+        <div class="footer-brand">
+          <a href="#top" class="logo logo--footer" aria-label="Shai's Catering">
+            <img src="images/logokleur.png" alt="" class="logo-img" />
+            <span class="logo-text">
+              <span class="logo-name">Shai&rsquo;s Catering</span>
+              <span class="logo-sub">Heerlijk Surinaams</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Heerlijke Surinaamse catering, bereid met authentieke kruiden &amp;
+            specerijen. Voor 20 tot 1.000+ gasten, in heel Nederland.
+          </p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Navigatie</h4>
+            <ul>
+              <li><a href="#verhaal">Verhaal</a></li>
+              <li><a href="#keuken">Keuken</a></li>
+              <li><a href="#menus">Menu&rsquo;s</a></li>
+              <li><a href="#galerij">Galerij</a></li>
+              <li><a href="#reviews">Reviews</a></li>
+              <li><a href="#contact">Offerte</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="tel:+31683831717">06 8383 1717</a></li>
+              <li><a href="https://wa.me/31683831717" target="_blank" rel="noopener">WhatsApp</a></li>
+              <li>Heel Nederland</li>
+              <li>Reactie binnen 24 uur</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Onze specialiteiten</h4>
+            <ul>
+              <li>Bruiloften</li>
+              <li>Familie-events</li>
+              <li>Bedrijfscatering</li>
+              <li>Religieuze ceremonies</li>
+              <li>Vegetarische menu&rsquo;s</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Shai&rsquo;s Catering &middot; Heerlijk Surinaams. Alle rechten voorbehouden.</p>
+        <p>Met liefde gemaakt &middot; vers op uw tafel.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING WHATSAPP ============ -->
+  <a href="https://wa.me/31683831717?text=Hoi%20Shai%2C%20ik%20heb%20een%20vraag." target="_blank" rel="noopener" class="float-whatsapp" aria-label="Stuur een WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.3 0-.5 0-.1-.6-1.5-.9-2.1-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.4 0 1.4 1.1 2.7 1.2 2.9.1.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4 0-.1-.3-.2-.5-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.8-3.1-.2-.3c-.8-1.4-1.3-2.9-1.3-4.5C3.5 7.3 7.3 3.5 12 3.5s8.5 3.8 8.5 8.5-3.8 8.2-8.5 8.2z"/>
+    </svg>
+  </a>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Foto bekijken">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Sluiten">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Vorige">&lsaquo;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Volgende">&rsaquo;</button>
+    <img src="" alt="" id="lightboxImg" />
+  </div>
+
+  <!-- ============ MOBILE NAV DRAWER ============ -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobiele navigatie">
+    <button class="drawer-close" id="drawerClose" aria-label="Sluiten">&times;</button>
+    <a href="#top" class="logo">
+      <img src="images/logokleur.png" alt="" class="logo-img" />
+      <span class="logo-text">
+        <span class="logo-name">Shai&rsquo;s Catering</span>
+        <span class="logo-sub">Heerlijk Surinaams</span>
+      </span>
+    </a>
+    <nav class="drawer-nav">
+      <a href="#verhaal">Verhaal</a>
+      <a href="#keuken">Keuken</a>
+      <a href="#menus">Menu&rsquo;s</a>
+      <a href="#galerij">Galerij</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Offerte</a>
+    </nav>
+    <div class="drawer-footer">
+      <a href="tel:+31683831717" class="btn btn-primary">Bel 06 8383 1717</a>
+      <a href="https://wa.me/31683831717" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp</a>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
